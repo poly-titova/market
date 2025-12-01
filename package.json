@@ -5,9 +5,14 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node ./src/service/service.js"
+    "start": "node ./src/service/service.js",
+    "start-front-server": "node ./src/express/express.js"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.0",
+    "pug": "^3.0.3"
+  }
 }

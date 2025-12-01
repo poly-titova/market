@@ -1,0 +1,32 @@
+header
+  .container
+    .header-top
+      a.logo(href='#')
+        i.fas.fa-desktop
+        span PC Market
+      .header-controls
+        button#themeToggle.theme-toggle
+          i#themeIcon.fas.fa-moon
+          span#themeText &Tcy;&iecy;&mcy;&ncy;&acy;&yacy; &tcy;&iecy;&mcy;&acy;
+        .user-actions
+          button#favoritesBtn.btn-icon(title='Избранное')
+            i.far.fa-heart
+          button#cartBtn.btn-icon(title='Корзина')
+            i.fas.fa-shopping-cart
+            span.cart-count 0
+          button#userBtn.btn-icon(title='Профиль')
+            i.far.fa-user
+    .header-bottom
+      button#mobileMenuToggle.mobile-menu-toggle
+        i.fas.fa-bars
+      ul#navMenu.nav-menu
+        li
+          a.nav-link.active(href='#' data-page='home') &Gcy;&lcy;&acy;&vcy;&ncy;&acy;&yacy;
+        li
+          a.nav-link(href='#' data-page='catalog') &Kcy;&acy;&tcy;&acy;&lcy;&ocy;&gcy;
+        li
+          a.nav-link(href='#' data-page='promotions') &Acy;&kcy;&tscy;&icy;&icy;
+        li
+          a.nav-link(href='#' data-page='contacts') &Kcy;&ocy;&ncy;&tcy;&acy;&kcy;&tcy;&ycy;
+      .contact-info
+        .phone +7 (999) 123-45-67

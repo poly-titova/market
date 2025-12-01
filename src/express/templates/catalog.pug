@@ -1,0 +1,69 @@
+extends layout.pug
+
+block content
+  #mainContent
+    .page-header
+      .container
+        h1.page-title &Kcy;&acy;&tcy;&acy;&lcy;&ocy;&gcy; &tcy;&ocy;&vcy;&acy;&rcy;&ocy;&vcy;
+        p.page-description
+          | &SHcy;&icy;&rcy;&ocy;&kcy;&icy;&jcy; &vcy;&ycy;&bcy;&ocy;&rcy; &kcy;&ocy;&mcy;&pcy;&softcy;&yucy;&tcy;&iecy;&rcy;&ncy;&ocy;&jcy; &tcy;&iecy;&khcy;&ncy;&icy;&kcy;&icy; &icy; &kcy;&ocy;&mcy;&pcy;&lcy;&iecy;&kcy;&tcy;&ucy;&yucy;&shchcy;&icy;&khcy; &dcy;&lcy;&yacy; &lcy;&yucy;&bcy;&ycy;&khcy; &zcy;&acy;&dcy;&acy;&chcy;
+    .container
+      .advantages-carousel
+        .carousel-container
+          #carouselSlides.carousel-slides
+          button#carouselPrev.carousel-nav.carousel-prev
+            i.fas.fa-chevron-left
+          button#carouselNext.carousel-nav.carousel-next
+            i.fas.fa-chevron-right
+          #carouselControls.carousel-controls
+      .main-content
+        aside.sidebar
+          h3 &Kcy;&acy;&tcy;&iecy;&gcy;&ocy;&rcy;&icy;&icy;
+          ul.categories
+            li
+              a(href='#' data-category='computers')
+                i.fas.fa-desktop.category-icon
+                |  &Gcy;&ocy;&tcy;&ocy;&vcy;&ycy;&iecy; &Pcy;&Kcy;
+            li
+              a(href='#' data-category='laptops')
+                i.fas.fa-laptop.category-icon
+                |  &Ncy;&ocy;&ucy;&tcy;&bcy;&ucy;&kcy;&icy;
+            li
+              a(href='#' data-category='components')
+                i.fas.fa-microchip.category-icon
+                |                   &Kcy;&ocy;&mcy;&pcy;&lcy;&iecy;&kcy;&tcy;&ucy;&yucy;&shchcy;&icy;&iecy;
+            li
+              a(href='#' data-category='peripherals')
+                i.fas.fa-keyboard.category-icon
+                |  &Pcy;&iecy;&rcy;&icy;&fcy;&iecy;&rcy;&icy;&yacy;
+            li
+              a(href='#' data-category='audio')
+                i.fas.fa-headphones.category-icon
+                |  &Acy;&ucy;&dcy;&icy;&ocy;
+          h3 &Fcy;&icy;&lcy;&softcy;&tcy;&rcy; &pcy;&ocy; &tscy;&iecy;&ncy;&iecy;
+          .price-filter
+            .price-inputs
+              input#minPrice.price-input(type='number' placeholder='Мин. цена' min='0' max='1000000')
+              input#maxPrice.price-input(type='number' placeholder='Макс. цена' min='0' max='1000000')
+            input#priceRange.price-slider(type='range' min='0' max='1000000' step='10000' value='1000000')
+            .price-labels
+              span 0 &rcy;&ucy;&bcy;.
+              span 1 000 000 &rcy;&ucy;&bcy;.
+            button#applyPriceFilter.btn.btn-primary.btn-block
+              | &Pcy;&rcy;&icy;&mcy;&iecy;&ncy;&icy;&tcy;&softcy; &fcy;&icy;&lcy;&softcy;&tcy;&rcy;
+        main.products-section
+          .section-header
+            h2.section-title &Vcy;&scy;&iecy; &tcy;&ocy;&vcy;&acy;&rcy;&ycy;
+            .sort-options
+              select#sortSelect.sort-select
+                option(value='popular') &Pcy;&ocy; &pcy;&ocy;&pcy;&ucy;&lcy;&yacy;&rcy;&ncy;&ocy;&scy;&tcy;&icy;
+                option(value='price-asc') &Pcy;&ocy; &tscy;&iecy;&ncy;&iecy; (&vcy;&ocy;&zcy;&rcy;&acy;&scy;&tcy;&acy;&ncy;&icy;&iecy;)
+                option(value='price-desc') &Pcy;&ocy; &tscy;&iecy;&ncy;&iecy; (&ucy;&bcy;&ycy;&vcy;&acy;&ncy;&icy;&iecy;)
+                option(value='newest') &Pcy;&ocy; &ncy;&ocy;&vcy;&icy;&zcy;&ncy;&iecy;
+              .view-options
+                button.view-btn(data-view='list' title='Список')
+                  i.fas.fa-list
+                button.view-btn(data-view='grid-2' title='2 колонки')
+                  i.fas.fa-th-large
+                button.view-btn(data-view='grid-3' title='3 колонки')
+                  i.fas.fa-th
